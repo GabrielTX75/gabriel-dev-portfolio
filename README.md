@@ -1,42 +1,37 @@
 # Gabriel Henrique — Developer Portfolio
 
-Portfólio público de aplicações práticas, estudos e projetos de desenvolvimento de software.
+Portfólio público com **50 aplicações independentes** em Python e tecnologias web.
 
-## Sobre
+Sou estudante e desenvolvedor em formação, interessado em Desenvolvimento de Sistemas, programação, automação e inteligência artificial. Este repositório registra minha evolução por meio de projetos práticos.
 
-Sou estudante e desenvolvedor em formação, interessado em Desenvolvimento de Sistemas, programação, automação e inteligência artificial. Este repositório documenta minha evolução por meio de aplicações independentes e executáveis.
+## Aplicações
 
-## Coleção de aplicações
-
-O objetivo é reunir **50 aplicações funcionais**, com código-fonte, instruções de execução e tecnologias identificadas.
-
-| Categoria | Aplicações | Tecnologias |
+| Categoria | Quantidade | Pasta |
 |---|---:|---|
-| Python e automação | 10 | Python |
-| Desenvolvimento Web | 10 | HTML, CSS, JavaScript |
-| Inteligência Artificial | 8 | Python, APIs |
-| Sistemas de gerenciamento | 8 | Python, Web, SQLite |
-| Segurança digital defensiva | 5 | Python, Web |
-| Jogos e interatividade | 5 | JavaScript, Python |
-| Dados e APIs | 4 | Python, TypeScript |
-| **Total planejado** | **50** | |
+| Python e automação | 10 | [apps/python](apps/python/) |
+| Desenvolvimento Web | 10 | [apps/web](apps/web/) |
+| Ferramentas de IA e texto | 8 | [apps/ai](apps/ai/) |
+| Sistemas de gerenciamento | 8 | [apps/sistemas](apps/sistemas/) |
+| Segurança digital defensiva | 5 | [apps/security](apps/security/) |
+| Jogos e interatividade | 6 | [apps/games](apps/games/) |
+| Dados e APIs | 3 | [apps/data](apps/data/) |
+| **Total** | **50** | |
 
-## Padrão dos projetos
+## Como executar
 
-Cada aplicação deve ter:
-- Código-fonte completo e independente.
-- Objetivo e funcionalidades descritos.
-- Instruções para executar.
-- Tecnologias utilizadas.
-- Limitações e próximos passos, quando aplicável.
+- **Python:** instale Python 3 e execute `python nome-do-arquivo.py` no terminal.
+- **Web:** baixe o arquivo `.html` e abra-o em um navegador moderno.
+- **APIs:** as aplicações de clima e feriados precisam de conexão com a internet. Não exigem chave de API.
 
-## Segurança
+Cada pasta contém uma lista de projetos e instruções específicas.
 
-Não armazene senhas, tokens, chaves de API ou informações pessoais neste repositório. Use variáveis de ambiente e arquivos locais ignorados pelo Git para configurações privadas.
+## Tecnologias
 
-## Estrutura
+Python 3, HTML5, CSS3, JavaScript, SQLite, JSON, CSV e APIs públicas.
 
-As aplicações ficam organizadas em `apps/`, separadas por categoria e numeradas. Consulte o README de cada pasta para instruções específicas.
+## Segurança e privacidade
+
+Não coloque senhas, tokens, chaves de API ou dados pessoais neste repositório público. Os projetos foram pensados para demonstração e aprendizado; revise e teste cada aplicação no ambiente em que for utilizada.
 
 ## Contato
 
@@ -44,4 +39,4 @@ As aplicações ficam organizadas em `apps/`, separadas por categoria e numerada
 
 ---
 
-*Portfólio em construção. A lista será atualizada conforme cada aplicação for implementada e testada.*
+*Projetos educacionais e demonstrativos. O portfólio continuará evoluindo com testes, melhorias e documentação.*
